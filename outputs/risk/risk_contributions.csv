@@ -1,0 +1,12 @@
+,holding,weight,risk share (full sample),"risk share (today, EWMA)"
+BIL,Cash (BIL),0.2508,-0.0008,-0.0007
+XLU,Utilities (XLU),0.2272,0.2415,0.1939
+XLI,Industrials (XLI),0.1363,0.191,0.2183
+XLK,Info Tech (XLK),0.1154,0.1596,0.317
+XLF,Financials (XLF),0.1111,0.2032,0.1272
+XLE,Energy (XLE),0.0508,0.0817,0.0512
+XLV,Healthcare (XLV),0.0411,0.039,0.0276
+XLP,Cons. Staples (XLP),0.0197,0.0155,0.0073
+VEU,Intl equity (VEU),0.0179,0.0242,0.0257
+VNQ,Real Estate (VNQ),0.016,0.0267,0.0104
+VTI,US total market (VTI),0.0138,0.0185,0.022
